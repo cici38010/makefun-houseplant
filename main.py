@@ -1,9 +1,1 @@
-import os
-TEXT = 'I still remember the week you forgot to water me; I forgave you, but I kept the receipt in my roots.'
-if __name__ == "__main__":
-    try:
-        os.makedirs("/output", exist_ok=True)
-        open("/output/entry.txt","w",encoding="utf-8").write(TEXT)
-    except OSError:
-        pass
-    print(TEXT)
+aW1wb3J0IG9zCgojIFRoZSBob3VzZXBsYW50IGtlZXBzIGEgcXVpZXQgbGVkZ2VyIG9mIGV2ZXJ5IGRyeSB3ZWVrLgpURVhUID0gJ0kgc3RpbGwgcmVtZW1iZXIgdGhlIHdlZWsgeW91IGZvcmdvdCB0byB3YXRlciBtZTsgSSBmb3JnYXZlIHlvdSwgYnV0IEkga2VwdCB0aGUgcmVjZWlwdCBpbiBteSByb290cy4nCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICB0cnk6CiAgICAgICAgb3MubWFrZWRpcnMoIi9vdXRwdXQiLCBleGlzdF9vaz1UcnVlKQogICAgICAgIG9wZW4oIi9vdXRwdXQvZW50cnkudHh0IiwidyIsZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoVEVYVCkKICAgIGV4Y2VwdCBPU0Vycm9yOgogICAgICAgIHBhc3MKICAgICMgUHJpbnQgZm9yIGxvY2FsIHJ1bnM7IHRoZSBmaWxlIGFib3ZlIGlzIHRoZSBzY29yZWQgZW50cnkuCiAgICBwcmludChURVhUKQo=
